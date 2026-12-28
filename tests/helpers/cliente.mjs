@@ -21,3 +21,5 @@ export async function entrar(srv) {
   if (r.status !== 200) throw new Error("não entrou: " + r.status);
   return c;
 }
+// Chave de envio como a que a tela gera.
+export const chave = () => crypto.randomUUID();

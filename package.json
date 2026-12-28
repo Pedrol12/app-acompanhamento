@@ -5,7 +5,7 @@
   "description": "Acompanhamento de comida, treino e peso (Cloudflare Pages Functions + D1).",
   "scripts": {
     "dev": "node scripts/localhost.mjs",
-    "test": "node --test --test-timeout=300000 \"tests/*.test.mjs\""
+    "test": "node --test --test-concurrency=3 --test-timeout=300000 \"tests/*.test.mjs\""
   },
   "devDependencies": {
     "wrangler": "4.166.0"
