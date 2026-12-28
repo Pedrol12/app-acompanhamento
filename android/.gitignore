@@ -1,0 +1,7 @@
+# Gerado pela compilação e dados só deste PC.
+.gradle/
+.kotlin/
+build/
+app/build/
+/local.properties
+*.apk

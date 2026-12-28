@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Halter branco, copiado das medidas de public/icons/halter.svg (512 -> área segura do ícone). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="15.6" android:translateY="15.6" android:scaleX="0.15" android:scaleY="0.15">
+        <group android:pivotX="256" android:pivotY="256" android:rotation="-45">
+            <path android:fillColor="#FFFFFF" android:pathData="M120,233h272v46h-272z" />
+            <path android:fillColor="#FFFFFF" android:pathData="M146,156h24a14,14 0 0 1 14,14v172a14,14 0 0 1 -14,14h-24a14,14 0 0 1 -14,-14v-172a14,14 0 0 1 14,-14z" />
+            <path android:fillColor="#FFFFFF" android:pathData="M342,156h24a14,14 0 0 1 14,14v172a14,14 0 0 1 -14,14h-24a14,14 0 0 1 -14,-14v-172a14,14 0 0 1 14,-14z" />
+            <path android:fillColor="#FFFFFF" android:pathData="M98,188h14a12,12 0 0 1 12,12v112a12,12 0 0 1 -12,12h-14a12,12 0 0 1 -12,-12v-112a12,12 0 0 1 12,-12z" />
+            <path android:fillColor="#FFFFFF" android:pathData="M400,188h14a12,12 0 0 1 12,12v112a12,12 0 0 1 -12,12h-14a12,12 0 0 1 -12,-12v-112a12,12 0 0 1 12,-12z" />
+        </group>
+    </group>
+</vector>

@@ -1,0 +1,968 @@
+{
+ "fatorPadrao": 1.2,
+ "fimDeSemana": [
+  "almoco",
+  "lanche",
+  "marmita"
+ ],
+ "sabado": "Almoço fora",
+ "refeicoes": [
+  {
+   "id": "antes",
+   "rotulo": "Café da manhã"
+  },
+  {
+   "id": "depois",
+   "rotulo": "Lanche da manhã"
+  },
+  {
+   "id": "almoco",
+   "rotulo": "Almoço"
+  },
+  {
+   "id": "lanche",
+   "rotulo": "Lanche da tarde"
+  },
+  {
+   "id": "marmita",
+   "rotulo": "Jantar"
+  }
+ ],
+ "dias": [
+  {
+   "cobradas": [
+    {
+     "id": "almoco",
+     "rotulo": "Almoço de domingo"
+    }
+   ],
+   "doDia": {}
+  },
+  {
+   "cobradas": [
+    {
+     "id": "antes",
+     "rotulo": "Café da manhã"
+    },
+    {
+     "id": "depois",
+     "rotulo": "Lanche da manhã"
+    },
+    {
+     "id": "almoco",
+     "rotulo": "Almoço"
+    },
+    {
+     "id": "lanche",
+     "rotulo": "Lanche da tarde"
+    },
+    {
+     "id": "marmita",
+     "rotulo": "Jantar"
+    }
+   ],
+   "doDia": {
+    "antes": "",
+    "depois": "A",
+    "almoco": "1",
+    "lanche": "1",
+    "marmita": "1"
+   }
+  },
+  {
+   "cobradas": [
+    {
+     "id": "antes",
+     "rotulo": "Café da manhã"
+    },
+    {
+     "id": "depois",
+     "rotulo": "Lanche da manhã"
+    },
+    {
+     "id": "almoco",
+     "rotulo": "Almoço"
+    },
+    {
+     "id": "lanche",
+     "rotulo": "Lanche da tarde"
+    },
+    {
+     "id": "marmita",
+     "rotulo": "Jantar"
+    }
+   ],
+   "doDia": {
+    "antes": "",
+    "depois": "B",
+    "almoco": "2",
+    "lanche": "2",
+    "marmita": "2"
+   }
+  },
+  {
+   "cobradas": [
+    {
+     "id": "antes",
+     "rotulo": "Café da manhã"
+    },
+    {
+     "id": "depois",
+     "rotulo": "Lanche da manhã"
+    },
+    {
+     "id": "almoco",
+     "rotulo": "Almoço"
+    },
+    {
+     "id": "lanche",
+     "rotulo": "Lanche da tarde"
+    },
+    {
+     "id": "marmita",
+     "rotulo": "Jantar"
+    }
+   ],
+   "doDia": {
+    "antes": "",
+    "depois": "A",
+    "almoco": "3",
+    "lanche": "3",
+    "marmita": "3"
+   }
+  },
+  {
+   "cobradas": [
+    {
+     "id": "antes",
+     "rotulo": "Café da manhã"
+    },
+    {
+     "id": "depois",
+     "rotulo": "Lanche da manhã"
+    },
+    {
+     "id": "almoco",
+     "rotulo": "Almoço"
+    },
+    {
+     "id": "lanche",
+     "rotulo": "Lanche da tarde"
+    },
+    {
+     "id": "marmita",
+     "rotulo": "Jantar"
+    }
+   ],
+   "doDia": {
+    "antes": "",
+    "depois": "B",
+    "almoco": "4",
+    "lanche": "4",
+    "marmita": "4"
+   }
+  },
+  {
+   "cobradas": [
+    {
+     "id": "antes",
+     "rotulo": "Café da manhã"
+    },
+    {
+     "id": "depois",
+     "rotulo": "Lanche da manhã"
+    },
+    {
+     "id": "almoco",
+     "rotulo": "Almoço"
+    },
+    {
+     "id": "lanche",
+     "rotulo": "Lanche da tarde"
+    },
+    {
+     "id": "marmita",
+     "rotulo": "Jantar"
+    }
+   ],
+   "doDia": {
+    "antes": "",
+    "depois": "A",
+    "almoco": "5",
+    "lanche": "5",
+    "marmita": "5"
+   }
+  },
+  {
+   "cobradas": [],
+   "doDia": {}
+  }
+ ],
+ "pratos": {
+  "antes": [
+   {
+    "prato": "",
+    "domingo": false,
+    "nome": "Fruta",
+    "kcal": 80,
+    "proteina": 1
+   }
+  ],
+  "depois": [
+   {
+    "prato": "A",
+    "domingo": false,
+    "nome": "Iogurte com granola",
+    "kcal": 250,
+    "proteina": 12
+   },
+   {
+    "prato": "B",
+    "domingo": false,
+    "nome": "Sanduíche de queijo",
+    "kcal": 300,
+    "proteina": 15
+   }
+  ],
+  "almoco": [
+   {
+    "prato": "1",
+    "domingo": false,
+    "nome": "Prato de exemplo 1: arroz, feijão e frango",
+    "kcal": 550,
+    "proteina": 40
+   },
+   {
+    "prato": "2",
+    "domingo": false,
+    "nome": "Prato de exemplo 2: massa com legumes",
+    "kcal": 500,
+    "proteina": 20
+   },
+   {
+    "prato": "3",
+    "domingo": false,
+    "nome": "Prato de exemplo 3: peixe com purê",
+    "kcal": 480,
+    "proteina": 35
+   },
+   {
+    "prato": "4",
+    "domingo": false,
+    "nome": "Prato de exemplo 4: carne com salada",
+    "kcal": 520,
+    "proteina": 38
+   },
+   {
+    "prato": "5",
+    "domingo": false,
+    "nome": "Prato de exemplo 5: omelete com arroz",
+    "kcal": 450,
+    "proteina": 25
+   },
+   {
+    "prato": "livre",
+    "domingo": true,
+    "nome": "Prato de exemplo de domingo",
+    "kcal": 550,
+    "proteina": 35
+   }
+  ],
+  "lanche": [
+   {
+    "prato": "1",
+    "domingo": false,
+    "nome": "Vitamina de banana",
+    "kcal": 220,
+    "proteina": 9
+   },
+   {
+    "prato": "2",
+    "domingo": false,
+    "nome": "Torrada com ovo",
+    "kcal": 210,
+    "proteina": 12
+   },
+   {
+    "prato": "3",
+    "domingo": false,
+    "nome": "Iogurte natural",
+    "kcal": 150,
+    "proteina": 8
+   },
+   {
+    "prato": "4",
+    "domingo": false,
+    "nome": "Mix de castanhas",
+    "kcal": 180,
+    "proteina": 5
+   },
+   {
+    "prato": "5",
+    "domingo": false,
+    "nome": "Queijo com fruta",
+    "kcal": 190,
+    "proteina": 10
+   }
+  ],
+  "marmita": [
+   {
+    "prato": "1",
+    "domingo": false,
+    "nome": "Sopa de legumes",
+    "kcal": 300,
+    "proteina": 12
+   },
+   {
+    "prato": "2",
+    "domingo": false,
+    "nome": "Wrap de frango",
+    "kcal": 400,
+    "proteina": 30
+   },
+   {
+    "prato": "3",
+    "domingo": false,
+    "nome": "Risoto simples",
+    "kcal": 450,
+    "proteina": 18
+   },
+   {
+    "prato": "4",
+    "domingo": false,
+    "nome": "Salada completa",
+    "kcal": 350,
+    "proteina": 22
+   },
+   {
+    "prato": "5",
+    "domingo": false,
+    "nome": "Panqueca salgada",
+    "kcal": 420,
+    "proteina": 24
+   }
+  ]
+ },
+ "alimentos": [
+  {
+   "id": "arroz-branco",
+   "nome": "Arroz branco",
+   "porcao": "1 colher de servir (45 g)",
+   "kcal": 58,
+   "proteina": 1.1
+  },
+  {
+   "id": "arroz-integral",
+   "nome": "Arroz integral",
+   "porcao": "1 colher de servir (45 g)",
+   "kcal": 56,
+   "proteina": 1.2
+  },
+  {
+   "id": "feijao-carioca",
+   "nome": "Feijão carioca",
+   "porcao": "1 concha (100 g)",
+   "kcal": 76,
+   "proteina": 4.8
+  },
+  {
+   "id": "feijao-preto",
+   "nome": "Feijão preto",
+   "porcao": "1 concha (100 g)",
+   "kcal": 77,
+   "proteina": 4.5
+  },
+  {
+   "id": "feijoada",
+   "nome": "Feijoada",
+   "porcao": "1 concha (150 g)",
+   "kcal": 176,
+   "proteina": 13
+  },
+  {
+   "id": "farofa",
+   "nome": "Farofa",
+   "porcao": "1 colher de sopa (20 g)",
+   "kcal": 81,
+   "proteina": 0.4
+  },
+  {
+   "id": "macarrao",
+   "nome": "Macarrão cozido",
+   "porcao": "1 pegador (100 g)",
+   "kcal": 136,
+   "proteina": 4.5
+  },
+  {
+   "id": "macarrao-molho",
+   "nome": "Macarrão com molho",
+   "porcao": "1 prato (250 g)",
+   "kcal": 350,
+   "proteina": 12
+  },
+  {
+   "id": "lasanha",
+   "nome": "Lasanha",
+   "porcao": "1 pedaço (250 g)",
+   "kcal": 410,
+   "proteina": 22
+  },
+  {
+   "id": "pure-batata",
+   "nome": "Purê de batata",
+   "porcao": "1 colher de servir (60 g)",
+   "kcal": 65,
+   "proteina": 1.2
+  },
+  {
+   "id": "batata-cozida",
+   "nome": "Batata cozida",
+   "porcao": "1 unidade média (140 g)",
+   "kcal": 73,
+   "proteina": 1.7
+  },
+  {
+   "id": "batata-frita",
+   "nome": "Batata frita",
+   "porcao": "1 porção (100 g)",
+   "kcal": 267,
+   "proteina": 5
+  },
+  {
+   "id": "batata-doce",
+   "nome": "Batata-doce cozida",
+   "porcao": "1 pedaço (100 g)",
+   "kcal": 77,
+   "proteina": 0.6
+  },
+  {
+   "id": "mandioca",
+   "nome": "Mandioca cozida",
+   "porcao": "1 pedaço (100 g)",
+   "kcal": 125,
+   "proteina": 0.6
+  },
+  {
+   "id": "polenta",
+   "nome": "Polenta",
+   "porcao": "1 pedaço (100 g)",
+   "kcal": 103,
+   "proteina": 2.3
+  },
+  {
+   "id": "pao-frances",
+   "nome": "Pão francês",
+   "porcao": "1 unidade (50 g)",
+   "kcal": 150,
+   "proteina": 4
+  },
+  {
+   "id": "pao-forma",
+   "nome": "Pão de forma",
+   "porcao": "2 fatias (50 g)",
+   "kcal": 127,
+   "proteina": 4.7
+  },
+  {
+   "id": "pao-integral",
+   "nome": "Pão integral",
+   "porcao": "2 fatias (50 g)",
+   "kcal": 127,
+   "proteina": 4.7
+  },
+  {
+   "id": "pao-queijo",
+   "nome": "Pão de queijo",
+   "porcao": "1 unidade média (40 g)",
+   "kcal": 145,
+   "proteina": 2
+  },
+  {
+   "id": "tapioca",
+   "nome": "Tapioca sem recheio",
+   "porcao": "1 unidade (60 g de goma)",
+   "kcal": 144,
+   "proteina": 0
+  },
+  {
+   "id": "cuscuz",
+   "nome": "Cuscuz de milho",
+   "porcao": "1 fatia (135 g)",
+   "kcal": 153,
+   "proteina": 3
+  },
+  {
+   "id": "bolo",
+   "nome": "Bolo simples",
+   "porcao": "1 fatia (60 g)",
+   "kcal": 220,
+   "proteina": 4
+  },
+  {
+   "id": "biscoito-salgado",
+   "nome": "Biscoito de água e sal",
+   "porcao": "5 unidades (30 g)",
+   "kcal": 130,
+   "proteina": 3
+  },
+  {
+   "id": "biscoito-recheado",
+   "nome": "Biscoito recheado",
+   "porcao": "3 unidades (40 g)",
+   "kcal": 189,
+   "proteina": 2.5
+  },
+  {
+   "id": "aveia",
+   "nome": "Aveia em flocos",
+   "porcao": "2 colheres de sopa (30 g)",
+   "kcal": 118,
+   "proteina": 4.2
+  },
+  {
+   "id": "granola",
+   "nome": "Granola",
+   "porcao": "3 colheres de sopa (40 g)",
+   "kcal": 170,
+   "proteina": 4
+  },
+  {
+   "id": "ovo-cozido",
+   "nome": "Ovo cozido",
+   "porcao": "1 unidade (50 g)",
+   "kcal": 73,
+   "proteina": 6.6
+  },
+  {
+   "id": "ovo-frito",
+   "nome": "Ovo frito",
+   "porcao": "1 unidade (50 g)",
+   "kcal": 120,
+   "proteina": 7.8
+  },
+  {
+   "id": "omelete",
+   "nome": "Omelete",
+   "porcao": "2 ovos",
+   "kcal": 200,
+   "proteina": 13
+  },
+  {
+   "id": "frango-grelhado",
+   "nome": "Peito de frango grelhado",
+   "porcao": "1 filé (120 g)",
+   "kcal": 191,
+   "proteina": 38
+  },
+  {
+   "id": "frango-frito",
+   "nome": "Frango frito",
+   "porcao": "1 pedaço (100 g)",
+   "kcal": 260,
+   "proteina": 28
+  },
+  {
+   "id": "frango-assado",
+   "nome": "Frango assado com pele",
+   "porcao": "1 sobrecoxa (110 g)",
+   "kcal": 270,
+   "proteina": 30
+  },
+  {
+   "id": "carne-bovina",
+   "nome": "Bife grelhado",
+   "porcao": "1 bife (100 g)",
+   "kcal": 219,
+   "proteina": 32
+  },
+  {
+   "id": "carne-moida",
+   "nome": "Carne moída refogada",
+   "porcao": "4 colheres de sopa (100 g)",
+   "kcal": 212,
+   "proteina": 27
+  },
+  {
+   "id": "carne-panela",
+   "nome": "Carne de panela",
+   "porcao": "2 pedaços (120 g)",
+   "kcal": 260,
+   "proteina": 35
+  },
+  {
+   "id": "costela",
+   "nome": "Costela assada",
+   "porcao": "1 pedaço (100 g)",
+   "kcal": 373,
+   "proteina": 29
+  },
+  {
+   "id": "linguica",
+   "nome": "Linguiça",
+   "porcao": "1 gomo (60 g)",
+   "kcal": 178,
+   "proteina": 12
+  },
+  {
+   "id": "porco",
+   "nome": "Lombo de porco assado",
+   "porcao": "1 fatia grossa (100 g)",
+   "kcal": 210,
+   "proteina": 36
+  },
+  {
+   "id": "peixe",
+   "nome": "Filé de peixe grelhado",
+   "porcao": "1 filé (120 g)",
+   "kcal": 154,
+   "proteina": 31
+  },
+  {
+   "id": "peixe-frito",
+   "nome": "Peixe frito",
+   "porcao": "1 filé (120 g)",
+   "kcal": 290,
+   "proteina": 30
+  },
+  {
+   "id": "atum",
+   "nome": "Atum em lata",
+   "porcao": "1/2 lata (60 g)",
+   "kcal": 100,
+   "proteina": 16
+  },
+  {
+   "id": "presunto",
+   "nome": "Presunto",
+   "porcao": "2 fatias (30 g)",
+   "kcal": 28,
+   "proteina": 4.3
+  },
+  {
+   "id": "mucarela",
+   "nome": "Queijo muçarela",
+   "porcao": "2 fatias (30 g)",
+   "kcal": 99,
+   "proteina": 6.8
+  },
+  {
+   "id": "queijo-branco",
+   "nome": "Queijo minas frescal",
+   "porcao": "1 fatia (30 g)",
+   "kcal": 79,
+   "proteina": 5.2
+  },
+  {
+   "id": "requeijao",
+   "nome": "Requeijão",
+   "porcao": "1 colher de sopa (30 g)",
+   "kcal": 77,
+   "proteina": 2.9
+  },
+  {
+   "id": "manteiga",
+   "nome": "Manteiga ou margarina",
+   "porcao": "1 ponta de faca (10 g)",
+   "kcal": 73,
+   "proteina": 0
+  },
+  {
+   "id": "leite",
+   "nome": "Leite integral",
+   "porcao": "1 copo (200 ml)",
+   "kcal": 120,
+   "proteina": 6
+  },
+  {
+   "id": "iogurte",
+   "nome": "Iogurte natural",
+   "porcao": "1 pote (170 g)",
+   "kcal": 87,
+   "proteina": 7
+  },
+  {
+   "id": "iogurte-proteico",
+   "nome": "Iogurte proteico",
+   "porcao": "1 unidade (170 g)",
+   "kcal": 110,
+   "proteina": 15
+  },
+  {
+   "id": "whey",
+   "nome": "Whey protein",
+   "porcao": "1 dose (30 g)",
+   "kcal": 120,
+   "proteina": 24
+  },
+  {
+   "id": "banana",
+   "nome": "Banana",
+   "porcao": "1 unidade (90 g)",
+   "kcal": 88,
+   "proteina": 1.2
+  },
+  {
+   "id": "maca",
+   "nome": "Maçã",
+   "porcao": "1 unidade (130 g)",
+   "kcal": 73,
+   "proteina": 0.4
+  },
+  {
+   "id": "laranja",
+   "nome": "Laranja",
+   "porcao": "1 unidade (150 g)",
+   "kcal": 69,
+   "proteina": 1.5
+  },
+  {
+   "id": "mamao",
+   "nome": "Mamão",
+   "porcao": "1 fatia (150 g)",
+   "kcal": 60,
+   "proteina": 0.8
+  },
+  {
+   "id": "manga",
+   "nome": "Manga",
+   "porcao": "1 unidade pequena (150 g)",
+   "kcal": 96,
+   "proteina": 0.9
+  },
+  {
+   "id": "melancia",
+   "nome": "Melancia",
+   "porcao": "1 fatia (200 g)",
+   "kcal": 66,
+   "proteina": 1.8
+  },
+  {
+   "id": "abacate",
+   "nome": "Abacate",
+   "porcao": "3 colheres de sopa (100 g)",
+   "kcal": 96,
+   "proteina": 1.2
+  },
+  {
+   "id": "salada",
+   "nome": "Salada de folhas e tomate",
+   "porcao": "1 prato pequeno (100 g)",
+   "kcal": 18,
+   "proteina": 1.1
+  },
+  {
+   "id": "legumes",
+   "nome": "Legumes cozidos",
+   "porcao": "1 porção (100 g)",
+   "kcal": 40,
+   "proteina": 1.8
+  },
+  {
+   "id": "azeite",
+   "nome": "Azeite",
+   "porcao": "1 colher de sopa (8 ml)",
+   "kcal": 72,
+   "proteina": 0
+  },
+  {
+   "id": "maionese",
+   "nome": "Maionese",
+   "porcao": "1 colher de sopa (20 g)",
+   "kcal": 60,
+   "proteina": 0.2
+  },
+  {
+   "id": "pizza",
+   "nome": "Pizza",
+   "porcao": "1 fatia (110 g)",
+   "kcal": 290,
+   "proteina": 13
+  },
+  {
+   "id": "hamburguer",
+   "nome": "Hambúrguer com pão e queijo",
+   "porcao": "1 unidade",
+   "kcal": 480,
+   "proteina": 26
+  },
+  {
+   "id": "cachorro-quente",
+   "nome": "Cachorro-quente",
+   "porcao": "1 unidade",
+   "kcal": 390,
+   "proteina": 13
+  },
+  {
+   "id": "coxinha",
+   "nome": "Coxinha",
+   "porcao": "1 unidade (80 g)",
+   "kcal": 226,
+   "proteina": 8
+  },
+  {
+   "id": "pastel",
+   "nome": "Pastel de carne",
+   "porcao": "1 unidade (90 g)",
+   "kcal": 350,
+   "proteina": 10
+  },
+  {
+   "id": "empada",
+   "nome": "Empada",
+   "porcao": "1 unidade (60 g)",
+   "kcal": 215,
+   "proteina": 5
+  },
+  {
+   "id": "pamonha",
+   "nome": "Pamonha",
+   "porcao": "1 unidade (160 g)",
+   "kcal": 270,
+   "proteina": 4
+  },
+  {
+   "id": "acai",
+   "nome": "Açaí com xarope",
+   "porcao": "1 tigela (300 g)",
+   "kcal": 330,
+   "proteina": 2
+  },
+  {
+   "id": "sorvete",
+   "nome": "Sorvete",
+   "porcao": "2 bolas (120 g)",
+   "kcal": 250,
+   "proteina": 4
+  },
+  {
+   "id": "chocolate",
+   "nome": "Chocolate ao leite",
+   "porcao": "4 quadradinhos (25 g)",
+   "kcal": 135,
+   "proteina": 1.8
+  },
+  {
+   "id": "brigadeiro",
+   "nome": "Brigadeiro",
+   "porcao": "1 unidade (20 g)",
+   "kcal": 75,
+   "proteina": 0.8
+  },
+  {
+   "id": "doce-leite",
+   "nome": "Doce de leite",
+   "porcao": "1 colher de sopa (20 g)",
+   "kcal": 61,
+   "proteina": 1.1
+  },
+  {
+   "id": "pudim",
+   "nome": "Pudim",
+   "porcao": "1 fatia (100 g)",
+   "kcal": 230,
+   "proteina": 6
+  },
+  {
+   "id": "amendoim",
+   "nome": "Amendoim torrado",
+   "porcao": "1 punhado (30 g)",
+   "kcal": 182,
+   "proteina": 7
+  }
+ ],
+ "bebidas": [
+  {
+   "id": "agua",
+   "nome": "Água",
+   "kcal100": 0,
+   "proteina100": 0
+  },
+  {
+   "id": "cafe",
+   "nome": "Café sem açúcar",
+   "kcal100": 2,
+   "proteina100": 0
+  },
+  {
+   "id": "cafe-acucar",
+   "nome": "Café com açúcar",
+   "kcal100": 30,
+   "proteina100": 0
+  },
+  {
+   "id": "refrigerante",
+   "nome": "Refrigerante",
+   "kcal100": 42,
+   "proteina100": 0
+  },
+  {
+   "id": "refrigerante-zero",
+   "nome": "Refrigerante zero",
+   "kcal100": 0,
+   "proteina100": 0
+  },
+  {
+   "id": "suco-laranja",
+   "nome": "Suco de laranja",
+   "kcal100": 45,
+   "proteina100": 0
+  },
+  {
+   "id": "leite",
+   "nome": "Leite integral",
+   "kcal100": 60,
+   "proteina100": 3.2
+  },
+  {
+   "id": "agua-coco",
+   "nome": "Água de coco",
+   "kcal100": 20,
+   "proteina100": 0
+  },
+  {
+   "id": "energetico",
+   "nome": "Energético",
+   "kcal100": 45,
+   "proteina100": 0
+  },
+  {
+   "id": "cerveja",
+   "nome": "Cerveja",
+   "kcal100": 43,
+   "proteina100": 0
+  },
+  {
+   "id": "vinho",
+   "nome": "Vinho",
+   "kcal100": 83,
+   "proteina100": 0
+  },
+  {
+   "id": "caipirinha",
+   "nome": "Caipirinha",
+   "kcal100": 150,
+   "proteina100": 0
+  },
+  {
+   "id": "destilado",
+   "nome": "Destilado",
+   "kcal100": 231,
+   "proteina100": 0
+  }
+ ],
+ "tamanhos": [
+  {
+   "nome": "Copo",
+   "ml": 200
+  },
+  {
+   "nome": "Lata",
+   "ml": 350
+  },
+  {
+   "nome": "Garrafa",
+   "ml": 600
+  }
+ ],
+ "marcaBebida": "bebida com calorias"
+}
