@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Acompanhamento</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="icons/halter-48.png">
+  <link rel="icon" type="image/svg+xml" href="icons/halter.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/entrada.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <section id="entrada" class="entrada" hidden>
+    <form id="form-entrada" class="cartao" novalidate>
+      <h1>Acompanhamento</h1>
+      <label class="campo">Senha
+        <input type="password" name="senha" autocomplete="current-password" required>
+      </label>
+      <p class="aviso" role="alert" hidden></p>
+      <button class="botao" type="submit">Entrar</button>
+    </form>
+  </section>
+  <main id="sistema" class="inicio" hidden>
+    <h1>Acompanhamento</h1>
+    <p class="suave">Você entrou. As telas de cardápio e treino vêm na próxima etapa.</p>
+    <button id="sair" class="botao claro" type="button">Sair</button>
+  </main>
+</body>
+</html>

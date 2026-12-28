@@ -1,0 +1,2 @@
+.entrada, .inicio { min-height: 100dvh; display: grid; place-content: center; padding: 20px; gap: 16px; }
+.entrada .cartao { width: min(360px, calc(100vw - 40px)); }

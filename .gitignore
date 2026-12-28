@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+*.sqlite
+*.sqlite-*
+*.log
+
+# Segredos
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env
+.env.*

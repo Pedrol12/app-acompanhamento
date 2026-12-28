@@ -1,0 +1,16 @@
+{
+  "name": "app-acompanhamento",
+  "private": true,
+  "type": "module",
+  "description": "Acompanhamento de comida, treino e peso (Cloudflare Pages Functions + D1).",
+  "scripts": {
+    "dev": "node scripts/localhost.mjs",
+    "test": "node --test --test-timeout=300000 \"tests/*.test.mjs\""
+  },
+  "devDependencies": {
+    "wrangler": "4.166.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

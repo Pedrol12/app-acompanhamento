@@ -1,0 +1,13 @@
+# Configuração do Cloudflare Pages.
+name = "app-acompanhamento"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "app-acompanhamento-db"
+# Trocar pelo id real só quando for publicar.
+database_id = "COLOCAR_O_ID_DO_BANCO_DEPOIS"
+# Nome do banco local (npm run dev).
+preview_database_id = "banco-local"
+migrations_dir = "migrations"
